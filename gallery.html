@@ -545,11 +545,129 @@ font-size:18px;
 </nav>
 
 <!-- HERO -->
-<div class="untree_co--site-hero" style="background-image: url('own image/tv.jpeg')">
+<div class="untree_co--site-hero" style="background-image: url('saravana img/tv2.jpg')">
 <div class="container">
-<h1 class="hero-heading">Gallery</h1>
+<h1 class="hero-heading"></h1>
 </div>
 </div>
+
+ <!-- Main Award Section -->
+<div class="main-trust-section" data-aos="fade-up">
+    <div class="container">
+        <div class="luxury-trust-card">
+            <div class="trust-badge-icon">
+                <img src="Award images/Digital-Award_RA-2026.png" alt="8.7 Rating">
+            </div>
+            <div class="trust-content">
+                <span class="trust-label">OFFICIAL RECOGNITION</span>
+                <h2 class="trust-title">Awarded for Exceptional Hospitality</h2>
+                <p class="trust-desc">Proudly recognized by Booking.com with an 8.7/10 rating for Vamsi's Woodside.</p>
+            </div>
+            <div class="trust-action">
+                <div class="stars">★★★★★</div>
+                <small>Traveller Review Award 2026</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>.main-trust-section {
+    padding: 40px 0;
+    background-color: var(--page-bg); /* Website olive cream color */
+}
+
+.luxury-trust-card {
+    background: #FAF9F6; /* Luxury white */
+    border-radius: 15px;
+    padding: 30px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid rgba(193, 163, 95, 0.2); /* Gold border */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Oru chinna gold line left side-la focus-ku */
+.luxury-trust-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 6px;
+    background: #C1A35F;
+}
+
+.trust-badge-icon img {
+    height: 80px;
+    width: auto;
+}
+
+.trust-content {
+    flex: 1;
+    padding: 0 40px;
+}
+
+.trust-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #C1A35F;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.trust-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: #3F3A34;
+    margin: 5px 0;
+}
+
+.trust-desc {
+    font-size: 15px;
+    color: #777;
+    margin: 0;
+}
+
+.trust-action {
+    text-align: center;
+    border-left: 1px solid #eee;
+    padding-left: 40px;
+}
+
+.stars {
+    color: #C1A35F;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.trust-action small {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #3F3A34;
+}
+
+/* Mobile View - Onnu mela onnu vara */
+@media (max-width: 991px) {
+    .luxury-trust-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    .trust-content {
+        padding: 20px 0;
+    }
+    .trust-action {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid #eee;
+        padding-top: 20px;
+        width: 100%;
+    }
+}</style>
 
 <!-- GALLERY SECTION -->
 <section class="container py-5">

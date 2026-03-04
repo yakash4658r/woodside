@@ -477,6 +477,7 @@ footer .col-md-6 a {
 </head>
 
 <body>
+    
 
     <div id="untree_co--overlayer"></div>
     <div class="loader">
@@ -582,6 +583,94 @@ footer .col-md-6 a {
         </a>
       </div>
     </div>
+
+<div class="award-glass-card" data-aos="zoom-in-up">
+    <div class="glass-content">
+        <div class="award-logo">
+            <img src="Award images/Digital-Award_RA-2026.png" alt="8.7 Score">
+        </div>
+        <div class="award-text">
+            <span class="award-year">2026 WINNER</span>
+            <h4>Traveller Review Award</h4>
+            <div class="rating-stars">★★★★★</div>
+        </div>
+    </div>
+</div>
+<style>.award-glass-card {
+    position: absolute;
+    bottom: 50px;
+    right: 50px; /* Right side-la floating look */
+    z-index: 10;
+    width: 280px;
+    background: rgba(255, 255, 255, 0.1); /* Transparent glass */
+    backdrop-filter: blur(15px); /* Background video blur aagum */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    animation: floatAnim 3s ease-in-out infinite; /* Light-ah mela keela move aagum */
+}
+
+.glass-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.award-logo img {
+    width: 70px;
+    height: auto;
+    filter: drop-shadow(0 0 5px rgba(255,255,255,0.5));
+}
+
+.award-text h4 {
+    color: #fff !important;
+    font-size: 16px !important;
+    margin: 0 !important;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.award-year {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #C1A35F; /* Gold color */
+    font-weight: bold;
+}
+
+.rating-stars {
+    color: #C1A35F;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Floating Animation */
+@keyframes floatAnim {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .award-glass-card {
+        bottom: 20px;
+        right: 20px;
+        left: 20px;
+        width: auto;
+    }
+}</style>
+
+
+
+
+
+
+
+
+
+
+
   </div>
 </section>
 
@@ -636,7 +725,7 @@ footer .col-md-6 a {
                         <!-- .suite -->
 
                         <div class="suite-contents" data-jarallax-element="50">
-                            <h2 class="suite-title">King Bedroom</h2>
+                            <h2 class="suite-title">Bedrooms</h2>
                             <div class="suite-excerpt">
                                 <p>Each of our well-furnished bedrooms offers a blend of comfort and luxury, featuring plush bedding, ample space, and modern amenities to ensure a peaceful and restful stay.</p>
                             </div>
@@ -733,7 +822,7 @@ footer .col-md-6 a {
                                     <img src="own asset/svg/wifi.svg" alt="Image" class="img-fluid">
                                 </div>
                                 <h3>Wi-Fi & Smart TV </h3>
-                                <p> Stay connected with high-speed internet and enjoy unlimited entertainment with a Smart TV in every room.</p>
+                                <p> Stay connected with high-speed internet and enjoy unlimited entertainment with a Smart TV.</p>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-4 mb-5" data-aos="fade-up" data-aos-delay="100">
